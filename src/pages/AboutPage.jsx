@@ -32,15 +32,16 @@ import shivang from "../assets/shivang.jpeg";
 import ashhadAli from '../assets/ashhad.jpeg'
 import madhavBansal from '../assets/madhav-bansal.PNG'
 import ritesh from '../assets/ritesh.PNG'
-import keshav from '../assets/keshav.PNG'
+// import keshav from '../assets/keshav.PNG'
 import vandna from '../assets/vandna.PNG'
-import dishant from '../assets/dishant.PNG'
+// import dishant from '../assets/dishant.PNG'
 import jatinJain from '../assets/jatinjain.PNG'
 import linkedIn from '../assets/linkedin.png'
 import portfolio from '../assets/portfolio.png'
 import siddharth from '../assets/siddharth.jpeg'
 import sania from '../assets/sania.jpeg'
-
+import afzal from '../assets/afzal2.jpeg'
+  
 
 import { motion } from "framer-motion";
 import {
@@ -586,7 +587,7 @@ const AboutPage = () => {
                     "https://www.linkedin.com/in/ritesh-pandey-15266a275/",
                 },
                 {
-                  name: "Kalpana ",
+                  name: "Kalpana",
                   role: "Senior Analyst",
                   image: kalpana,
                   linkedin:
@@ -599,19 +600,26 @@ const AboutPage = () => {
                 //   linkedin: "#",
                 // },
                 {
-                  name: "Shivang ",
+                  name: "Shivang",
                   role: "Junior Analyst",
                   image: shivang,
                   linkedin:
                     "https://www.linkedin.com/in/shivang-782630230",
                 },
 
+                // {
+                //   name: "Dishant Sharma ",
+                //   role: "Software Engineer",
+                //   image: dishant,
+                //   linkedin:
+                //     "https://www.linkedin.com/in/dishantsharma7 ",
+                // },
                 {
-                  name: "Dishant Sharma ",
-                  role: "Software Engineer",
-                  image: dishant,
+                  name: "Afzal",
+                  role: "Application Developer",
+                  image: afzal,
                   linkedin:
-                    "https://www.linkedin.com/in/dishantsharma7 ",
+                    "https://www.linkedin.com/in/afzal-97b608275",
                 },
                 {
                   name: "Vandana Shakya ",
